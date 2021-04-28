@@ -15,5 +15,8 @@ fi
 I can put in a hyperlink here too, to the same code on github (this example is a secret gist, not a repo, but any link will work)
 https://gist.github.com/buddej/a8cb13b32f34e3b2f167623368b86528
 
+It probably makes more sense to link directly to the file in the repo, if it is a permanent file\
+e.g. [Dockerfile](https://github.com/buddej/mgi-hpc/blob/master/markduplicates/Dockerfile)
+
 ## Links to the Wiki
 Here is a link to the [[Table of Contents]]
