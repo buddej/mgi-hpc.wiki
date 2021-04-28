@@ -15,5 +15,5 @@ fi
 I can put in a hyperlink here too, to the same code on github (this example is a secret gist, not a repo, but any link will work)
 https://gist.github.com/buddej/a8cb13b32f34e3b2f167623368b86528
 
-## Links to the Wiki
+## Links to the Wiki [Table of Contents](https://github.com/buddej/mgi-hpc/wiki/Table-of-Contents)
 Here is a link to the 
