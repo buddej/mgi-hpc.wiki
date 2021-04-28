@@ -2,4 +2,4 @@
 Just here to be the target of a link
 
 ### Here is an image
-[[https://github.com/NeuroGenomicsAndInformatics/FileMakerPro/blob/master/2020/DystoniaDB_Schema.svg]]
+[[https://github.com/buddej/mgi-hpc/blob/master/images/ScreenShot_2021-04-27_at_14.41.21PM.png]]
